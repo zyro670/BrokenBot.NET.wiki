@@ -96,5 +96,6 @@ Note: Uses `Instant Distortion` cheat
 
 - Stand in your desired map
 - Set `WaitTimeDistortion` to how many minutes to wait before ending current and spawning a new distortion.
+- Restart bot if a distortion doesn't appear properly the first time.
 
 **Currently has no shiny or in battle checks. Literally just spams distortions after X amount of time.**
