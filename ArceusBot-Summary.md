@@ -39,6 +39,7 @@ Bot Setup:
 - Start the bot in the overworld.
 **Under `StaticAlphaScanConditions`**
 - Set `MaxAdvancesToSearch` (ex: If set to 50, will search for a shiny within 50 advances).
+- If you have a specific IV spread in mind, fill it out here. Otherwise leave this empty.
 - Set how many shiny rolls to do (ex: 2 if you have Research Level 10 for a specific encounter).
 - Set `InItSpawn` to true if you just entered the map and did not physically spawn any Pokémon.
 - Toggle `SpawnIsStaticAlpha` to True if searching with `StaticAlphaScan`, otherwise leave false.
