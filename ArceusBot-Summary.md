@@ -85,7 +85,7 @@ Notes: This mode uses `InvincibleTrainer` and `PP Never Decreases` cheats in ord
 - Ensure `DUP` menu is hovered over the `SaveGame` tab when it is opened, bot will save the game every 50 advances in case of a game crash.
 - If the spawn is one of the 100% static Alphas, set `SpawnIsStaticAlpha` to true under `AlphaScanConditions`.
 - Set number of advances to do. The bot will stop when it is in battle with any shiny, so you do not need to worry about overshooting the advances.
-- Knockout/Catch/Despawn the present encounter.
+- Knockout/Catch/Despawn the present encounter, sleep to Morning/Nightfall whichever is opposite of what current time is, tp back to spawn zone.
 - Start the bot.
 
 **Note: To ensure a smooth and quicker battling experience, your battle fighter should be able to knockout the encounter with the first move as the bot will mash A until out of battle. Preferably a tanky, Level 100 Pokémon with a strong first move is the best option. Currently no logic to handle your Pokémon fainting.**
