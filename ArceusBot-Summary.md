@@ -21,6 +21,9 @@ To perform `Outbreak Hunter`:
 
 Bot Setup:
 - Set the `ScanLocation` to the desired map you want to enter/exit.
+
+**If you want to use Teleportation, toggle `TeleportToHunt` as `True` under `SpecialConditions`, otherwise leave false. If false you need to ensure `Wyrdeer` is the mount currently set when in a map. The bot will _dash_ to exit out of the map. Increase `HoldBMs` if the default time is not long enough.**
+
 - In game talk to the guard and hover your cursor over the desired map, then press B to back out into the overworld.
 - Set your `SpeciesToHunt` under `Special Conditions Settings` Ex: Eevee Braviary Rotom.
 **When a match is found the bot will clear the `SpeciesToHunt` section and set it to the species found.**
