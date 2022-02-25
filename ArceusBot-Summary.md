@@ -7,6 +7,7 @@ Bot Types:
 - `StaticAlphaScan`: Scans all the Alpha Pokémon in the current map and return results specified
 - `TimeAdvancer`: Advances time to replace camping to respawn Pokemon
 - `DistortionSpammer`: Spams distortions
+- `DistortionReader`: Scans the map for rare spawns only
 
 -----
 
@@ -25,7 +26,10 @@ Bot Setup:
 **If you want to use Teleportation, toggle `TeleportToHunt` as `True` under `SpecialConditions`, otherwise leave false. If false you need to ensure `Wyrdeer` is the mount currently set when in a map. The bot will _dash_ to exit out of the map. Increase `HoldBMs` if the default time is not long enough.**
 
 - In game talk to the guard and hover your cursor over the desired map, then press B to back out into the overworld.
-- Set your `SpeciesToHunt` under `Special Conditions Settings` Ex: Eevee Braviary Rotom.
+- Set your `SpeciesToHunt` under `Special Conditions Settings` separated by commas. Ex: Eevee,Turtwig,Rotom
+
+![image](https://user-images.githubusercontent.com/62817135/155654358-28a8bbf5-2f8d-49aa-ac9b-111f0b9fdc71.png)
+
 **When a match is found the bot will clear the `SpeciesToHunt` section and set it to the species found.**
 - Rotate the camera so that you are facing the camera/the guard's back is visible.
 - Hit start and bot will stop once a desired species is present.
@@ -104,3 +108,23 @@ Note: Uses `Instant Distortion` cheat
 - Restart bot if a distortion doesn't appear properly the first time.
 
 **Currently has no shiny or in battle checks. Literally just spams distortions after X amount of time.**
+
+-----
+
+To perform `DistortionReader`
+
+**This mode only scans for the RARE spawns of each location.**
+
+- Stand in a desired map and set the `ScanLocation` to this map.
+- Set your `Shiny Rolls`.
+- Set your `SpeciesToHunt`.
+
+![image](https://user-images.githubusercontent.com/62817135/155654483-1daa164e-809d-4a5d-b906-f59f0489a673.png)
+
+- Additionally you can paste a discord channel to post an embed with the encounter you find. Type `$ae` or `$arceusembed` in a discord channel the bot acknowledges
+
+![image](https://user-images.githubusercontent.com/62817135/155654291-6e2d2785-315f-40fd-94fa-8f127a4f5094.png)
+
+- Save the game then start the bot. 
+- When a match is found the bot will pause, allowing you to decide if you wish to keep it or not. If the match is not desired, type `$toss` and it will ignore the match and continue the routine.
+- Take note of the location of the match, as you will need to wait for a distortion to spawn there in order to find the shiny encounter. It will not spawn in a different location.
