@@ -117,7 +117,8 @@ To perform `DistortionReader`
 
 - Stand in a desired map and set the `ScanLocation` to this map.
 - Set your `Shiny Rolls`.
-- Set your `SpeciesToHunt`.
+- Set your `SpeciesToHunt` separated by commas or leave blank.
+- If you only want to hunt for `Alphas`, toggle `DistortionAlphaOnly` to true under `Special Conditions`
 
 ![image](https://user-images.githubusercontent.com/62817135/155654483-1daa164e-809d-4a5d-b906-f59f0489a673.png)
 
