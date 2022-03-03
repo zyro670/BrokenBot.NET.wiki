@@ -8,6 +8,7 @@ Bot Types:
 - `TimeAdvancer`: Advances time to replace camping to respawn Pokemon
 - `DistortionSpammer`: Spams distortions
 - `DistortionReader`: Scans the map for rare spawns only
+- `MMOHunter`: Automated entering/exiting town until a desired Species from a MMO is present
 
 -----
 
@@ -18,12 +19,14 @@ Bot Types:
 
 -----
 
-To perform `Outbreak Hunter`:
+To perform `Outbreak Hunter` or `MMO Hunter`:
 
 Bot Setup:
 - Set the `ScanLocation` to the desired map you want to enter/exit.
 
 **If you want to use Teleportation, toggle `TeleportToHunt` as `True` under `SpecialConditions`, otherwise leave false. If false you need to ensure `Wyrdeer` is the mount currently set when in a map. The bot will _dash_ to exit out of the map. Increase `HoldBMs` if the default time is not long enough.**
+
+Note: Under `SpecialConditions` set your desired `MapEntryClicks` to perform `D-Right` for the first time you load out of town. Leave at 0 if you manually placed the map cursor out of town.
 
 - In game talk to the guard and hover your cursor over the desired map, then press B to back out into the overworld.
 - Set your `SpeciesToHunt` under `Special Conditions Settings` separated by commas. Ex: Eevee,Turtwig,Rotom
