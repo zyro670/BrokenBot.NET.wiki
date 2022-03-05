@@ -38,6 +38,8 @@ Note: MMOHunter currently only scans the first 4 spawns and the respawns. It doe
 - Rotate the camera so that you are facing the camera/the guard's back is visible.
 - Hit start and bot will stop once a desired species is present.
 
+Additional MMO Hunter Notes: If a shiny is found the bot will enter their coordinates and wait for you to type **$continue** then teleport you to their location. If you have more than one shiny found, it will take the coordinates of the last found shiny.
+
 -----
 
 To perform `StaticAlphaScan`:
