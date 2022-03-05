@@ -30,7 +30,7 @@ Bot Setup:
 - Set your `SpeciesToHunt` separated by commas. Ex: Eevee,Turtwig,Rotom
 - If hunting for MMOs, under `Special Conditions` toggle MMOAlphaShinyOnly if you only want to search for an alpha shiny.
 
-Note: MMOHunter currently only scans the first 4 spawns and the respawns. It does not account for possible bonus rounds yet.
+Note: MMOHunter currently only scans the first 4 spawns and the respawns. It does not account for possible bonus rounds yet. If you only want to search for and STOP on a species, toggle `HuntAndScan` to true under `Special Conditions`
 
 ![image](https://user-images.githubusercontent.com/62817135/155654358-28a8bbf5-2f8d-49aa-ac9b-111f0b9fdc71.png)
 
