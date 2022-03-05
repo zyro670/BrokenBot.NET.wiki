@@ -11,8 +11,6 @@ Bot Types:
 - `PlayerCoordScan`: Grabs and autofill player coordinates.
 
 -----
-
-- Uses `Invincible Trainer` cheat so your player does not faint from attacks or falling while performing advances
 - Works in tandem with [Lincoln-LM's](https://github.com/Lincoln-LM) [LiveMap](https://github.com/Lincoln-LM/PLA-Live-Map) for easy automated shiny hunting
 
 **If you wish to scan `ALL` Pokémon on the map, it is better to use the `LiveMap`.**
