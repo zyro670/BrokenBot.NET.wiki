@@ -1,14 +1,14 @@
 **ArceusBot**
 -----
 Bot Types:
-- `Outbreak Hunter`: Automated entering/exiting town until a desired Species Outbreak is present
-- `SeedAdvancer`: Automated advances for RNGing encounters
-- `PlayerCoordScan`: Grabs and autofill player coordinates
-- `StaticAlphaScan`: Scans all the Alpha Pokémon in the current map and return results specified
-- `TimeAdvancer`: Advances time to replace camping to respawn Pokemon
-- `DistortionSpammer`: Spams distortions
-- `DistortionReader`: Scans the map for rare spawns only
-- `MMOHunter`: Automated entering/exiting town until a desired Species from a MMO is present
+- `Outbreak Hunter`: Automated entering/exiting town until a desired Species Outbreak is present.
+- `MMOHunter`: Automated entering/exiting town until a desired Species from a MMO is present. Scans the map for all encounters and checks for Shiny or Alpha Shiny.
+- `SeedAdvancer`: Automated advances for RNGing encounters.
+- `TimeAdvancer`: Advances time to replace camping to respawn Pokemon.
+- `StaticAlphaScan`: Scans all the Alpha Pokémon in the current map and return results specified.
+- `DistortionSpammer`: Spams distortions.
+- `DistortionReader`: Scans the map for rare spawns only.
+- `PlayerCoordScan`: Grabs and autofill player coordinates.
 
 -----
 
@@ -26,10 +26,11 @@ Bot Setup:
 
 **If you want to use Teleportation, toggle `TeleportToHunt` as `True` under `SpecialConditions`, otherwise leave false. If false you need to ensure `Wyrdeer` is the mount currently set when in a map. The bot will _dash_ to exit out of the map. Increase `HoldBMs` if the default time is not long enough.**
 
-Note: Under `SpecialConditions` set your desired `MapEntryClicks` to perform `D-Right` for the first time you load out of town. Leave at 0 if you manually placed the map cursor out of town.
-
 - In game talk to the guard and hover your cursor over the desired map, then press B to back out into the overworld.
-- Set your `SpeciesToHunt` under `Special Conditions Settings` separated by commas. Ex: Eevee,Turtwig,Rotom
+- Set your `SpeciesToHunt` separated by commas. Ex: Eevee,Turtwig,Rotom
+- If hunting for MMOs, under `Special Conditions` toggle MMOAlphaShinyOnly if you only want to search for an alpha shiny.
+
+Note: MMOHunter currently only scans the first 4 spawns and the respawns. It does not account for possible bonus rounds yet.
 
 ![image](https://user-images.githubusercontent.com/62817135/155654358-28a8bbf5-2f8d-49aa-ac9b-111f0b9fdc71.png)
 
