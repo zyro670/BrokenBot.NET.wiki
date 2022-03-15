@@ -20,5 +20,5 @@ Bot Types:
 
 If you do not want to set up a discord bot, you can see logs of your shinies in the `Results` tab.
 
-![image](https://user-images.githubusercontent.com/62817135/158321919-3b0ffa54-2138-4127-98cb-45c0217f88f0.png)
+![image](https://user-images.githubusercontent.com/62817135/158381735-b2758ed4-41d1-417b-8b6c-5dca0435e8ba.png)
 
