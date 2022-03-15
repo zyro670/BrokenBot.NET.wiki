@@ -17,3 +17,8 @@ Bot Types:
 - For each bot you can paste a discord channel to post an embed with the encounter you find under `ArceusEmbedChannels`. Type `$ae` or `$arceusembed` in a discord channel the bot acknowledges.
 
 ![image](https://user-images.githubusercontent.com/62817135/155654291-6e2d2785-315f-40fd-94fa-8f127a4f5094.png)
+
+If you do not want to set up a discord bot, you can see logs of your shinies in the `Results` tab
+
+![image](https://user-images.githubusercontent.com/62817135/158321919-3b0ffa54-2138-4127-98cb-45c0217f88f0.png)
+
