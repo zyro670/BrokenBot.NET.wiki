@@ -2,7 +2,7 @@
 -----
 Bot Types:
 - [Massive Mass Outbreak Hunter Bot](https://github.com/zyro670/NotForkBot.NET/wiki/1.-Outbreak-MMO-Hunter-Bot): Automated entering/exiting town until a desired Species Outbreak is present.
-- [StaticAlphaScanBot](https://github.com/zyro670/NotForkBot.NET/wiki/2.-Static-Alpha-Scan): Scans all the Alpha Pokémon in the current map and return results specified.
+- [StaticAlphaScanBot](https://github.com/zyro670/NotForkBot.NET/wiki/2.-Static-Alpha-Scan): Scans all the Static Alpha Pokémon in the current map and return results specified.
 - [SeedAdvancerBot](https://github.com/zyro670/NotForkBot.NET/wiki/3.-Seed-Advancer-&-Time-Seed-Advancer): Automated advances for RNGing encounters.
 - [DistortionBot](https://github.com/zyro670/NotForkBot.NET/wiki/4.-Distortion-Bot): Spams distortions.
 - `PlayerCoordScan`: Grabs and autofill player coordinates.
