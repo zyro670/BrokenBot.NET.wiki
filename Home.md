@@ -18,7 +18,10 @@ Bot Types:
 
 ![image](https://user-images.githubusercontent.com/62817135/155654291-6e2d2785-315f-40fd-94fa-8f127a4f5094.png)
 
-If you do not want to set up a discord bot, you can see logs of your shinies in the `Results` tab.
+If you do not want to set up a discord bot, you can see logs of your shinies in the `Results` tab. Continue and Toss buttons have been added as well.
 
 ![image](https://user-images.githubusercontent.com/62817135/158381735-b2758ed4-41d1-417b-8b6c-5dca0435e8ba.png)
+
+![image](https://user-images.githubusercontent.com/62817135/158714641-8824e4dd-298f-4394-9ad8-fd06a096ac43.png)
+
 
