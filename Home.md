@@ -13,7 +13,7 @@ Bot Types:
 **If you wish to scan `ALL` Pokémon on the map, it is better to use the `LiveMap`.**
 
 -----
-
+- Each bot mode has their own set of Shiny Rolls you will need to set for their specific task.
 - For each bot you can paste a discord channel to post an embed with the encounter you find under `ArceusEmbedChannels`. Type `$ae` or `$arceusembed` in a discord channel the bot acknowledges.
 
 ![image](https://user-images.githubusercontent.com/62817135/155654291-6e2d2785-315f-40fd-94fa-8f127a4f5094.png)
