@@ -1,7 +1,7 @@
 **ArceusBot**
 -----
 Bot Types:
-- [Massive Mass Outbreak Hunter Bot](https://github.com/zyro670/NotForkBot.NET/wiki/1.-Outbreak-MMO-Hunter-Bot): Automated entering/exiting town until a desired Species Outbreak is present. Permuting paths also possible with [PermuteMMO Lib](https://github.com/kwsch/PermuteMMO).
+- [Massive Mass Outbreak Hunter Bot](https://github.com/zyro670/NotForkBot.NET/wiki/1.-Massive-Mass-Outbreak-Bot): Automated entering/exiting town until a desired Species Outbreak is present. Permuting paths also possible with [PermuteMMO Lib](https://github.com/kwsch/PermuteMMO).
 - [StaticAlphaScanBot](https://github.com/zyro670/NotForkBot.NET/wiki/2.-Static-Alpha-Scan): Scans all the Static Alpha Pokémon in the current map and return results specified.
 - [SeedAdvancerBot](https://github.com/zyro670/NotForkBot.NET/wiki/3.-Seed-Advancer-&-Time-Seed-Advancer): Automated advances for RNGing encounters.
 - [DistortionBot](https://github.com/zyro670/NotForkBot.NET/wiki/4.-Distortion-Bot): Spams distortions.
