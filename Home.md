@@ -8,11 +8,13 @@ Bot Types:
 - `PlayerCoordScan`: Grabs and autofill player coordinates.
 
 -----
+
 - Works in tandem with [Lincoln-LM's](https://github.com/Lincoln-LM) [LiveMap](https://github.com/Lincoln-LM/PLA-Live-Map) for easy automated shiny hunting
 
 **If you wish to scan `ALL` Pokémon on the map, it is better to use the `LiveMap`.**
 
 -----
+
 - Each bot mode has their own set of Shiny Rolls you will need to set for their specific task.
 - For each bot you can paste a discord channel to post an embed with the encounter you find under `ArceusEmbedChannels`. Type `$ae` or `$arceusembed` in a discord channel the bot acknowledges.
 
@@ -25,3 +27,13 @@ If you do not want to set up a discord bot, you can see logs of your shinies in 
 ![image](https://user-images.githubusercontent.com/62817135/158714641-8824e4dd-298f-4394-9ad8-fd06a096ac43.png)
 
 
+-----
+
+Special Thanks:
+- Lincoln-LM for initial RNG logic on PLA release
+- SantaCrab2 for initial RNG logic implementation into C#
+- Capitalism for initial Distortion logic
+- Kurt and Anubis for PermuteMMO & EtumrepMMO
+- Mysticial for the PLA_SeedFinder magic
+- Koi for always assisting with optimizations and refactoring
+- Elvis for stress testing and reporting bugs
