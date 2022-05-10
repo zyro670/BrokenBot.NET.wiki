@@ -5,6 +5,7 @@ Bot Types:
 - [StaticAlphaScanBot](https://github.com/zyro670/NotForkBot.NET/wiki/2.-Static-Alpha-Scan): Scans all the Static Alpha Pokémon in the current map and return results specified.
 - [SeedAdvancerBot](https://github.com/zyro670/NotForkBot.NET/wiki/3.-Seed-Advancer-&-Time-Seed-Advancer): Automated advances for RNGing encounters.
 - [DistortionBot](https://github.com/zyro670/NotForkBot.NET/wiki/4.-Distortion-Bot): Spams distortions.
+- [MultiSpawnerPathing](https://github.com/zyro670/NotForkBot.NET/wiki/5.-MultiSpawner-Pathing): Permutations for various MultiSpawner RNG.
 - `PlayerCoordScan`: Grabs and autofill player coordinates.
 
 -----
