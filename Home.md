@@ -12,10 +12,6 @@ Bot Types:
 
 _Important Note_: Automatic build currently does not build x64 and x86 folders that contain the Interop.dlls needed to run other aspects of this fork. You can download the automatic build of ForkBot.NET [here](https://dev.azure.com/koigithub3088/SysBot_KoiFork/_build/results?buildId=404&view=artifacts&pathAsName=false&type=publishedArtifacts) then copy the x64 and x86 folders over.
 
-- Works in tandem with [Lincoln-LM's](https://github.com/Lincoln-LM) [LiveMap](https://github.com/Lincoln-LM/PLA-Live-Map) for easy automated shiny hunting
-
-**If you wish to scan `ALL` Pokémon on the map, it is better to use the `LiveMap`.**
-
 -----
 
 - For each bot you can paste a discord channel to post an embed with the encounter you find under `ArceusEmbedChannels`. Type `$ae` or `$arceusembed` in a discord channel the bot acknowledges.
