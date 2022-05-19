@@ -10,7 +10,7 @@ Bot Types:
 
 -----
 
-_Important Note_: Automatic build currently does not build x64 and x86 folders that contain the Interop.dlls needed to run other aspects of this fork. You can download the automatic build of ForkBot.NET [here](https://dev.azure.com/koigithub3088/SysBot_KoiFork/_build/results?buildId=404&view=artifacts&pathAsName=false&type=publishedArtifacts) then copy the x64 and x86 folders over.
+_Important Note_: Automatic build currently does not build x64 and x86 folders that contain the Interop.dlls needed to run other aspects of this fork. You can download the automatic build of ForkBot.NET [here](https://dev.azure.com/koigithub3088/SysBot_KoiFork/_build/results?buildId=404&view=artifacts&pathAsName=false&type=publishedArtifacts) then copy the x64 and x86 folders over. You will also need to add yourself as a sudo using the `$addsudo` command. Ex: `$addsudo @yourusernamehere`
 
 -----
 
