@@ -16,5 +16,5 @@ RaidBot SVSetup:
 -----
 
 **TODO:**
-- Find a stable pointer for raid code, very wonky
 - Read Raid Boss and Player PK9s
+- Find offset for when we can Terastallize
