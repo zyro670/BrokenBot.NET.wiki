@@ -18,5 +18,5 @@ RaidBot SVSetup:
 
 **TODO:**
 - Read Raid Boss and Player PK9s
-- Find offset for when we can Terastallize
+- Find offset for when we can Terastallize to make raid battle less dumb
 - Fix Rollover Prevention
