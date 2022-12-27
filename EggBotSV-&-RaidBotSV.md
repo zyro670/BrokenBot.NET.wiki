@@ -10,6 +10,7 @@ RaidBot SVSetup:
 - Enter EmbedChannelIDs to allow the bot to post embeds for Raid Hosting.
 - Code the raid to true if you want a coded raid.
 - Start bot.
+- To ban naughty raiders from participating, paste their ID in the BannedRaiders collection. Can add their OT under NAME or any notes for yourself.
 
 ![image](https://user-images.githubusercontent.com/62817135/209497400-d6d8cd71-040f-4a4b-8930-ff60f3acb17f.png)
 
@@ -18,3 +19,4 @@ RaidBot SVSetup:
 **TODO:**
 - Read Raid Boss and Player PK9s
 - Find offset for when we can Terastallize
+- Fix Rollover Prevention
