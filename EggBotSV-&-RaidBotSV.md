@@ -5,7 +5,6 @@
 
 RaidBot SVSetup:
 
-- You need to be using [Koi's fork of SysBot.Base](https://github.com/Koi-3088/sys-usb-botbase) to able to get screenshots via in-game.
 - Stand in front of your raid crystal and save.
 - In game Options make sure Give Nicknames is Off. Just incase if it catches the mon instead of backing out from catching.
 - Enter raid description, title, and footer as you like.
