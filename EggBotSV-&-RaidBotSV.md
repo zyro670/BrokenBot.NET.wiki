@@ -6,6 +6,7 @@
 RaidBot SVSetup:
 
 - Stand in front of your raid crystal and save.
+- In game Options make sure Give Nicknames is Off. Just incase if it catches the mon instead of backing out from catching.
 - Enter raid description, title, and footer as you like.
 - Enter EmbedChannelIDs to allow the bot to post embeds for Raid Hosting.
 - Set Raid Species for a thumbnail in the embed. (Don't have the raid mon pointer yet so have to do it this way)
