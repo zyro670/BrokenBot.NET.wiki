@@ -1,5 +1,12 @@
-**ArceusBot**
+**Scarlet/Violet EggBot and RaidBot**
+
+Bot Types:
+- [EggBotSV](https://github.com/zyro670/NotForkBot.NET/wiki/EggBot-SV) - Bot egg encounters by making a sandwich in picnic and afking for shinies.
+- [RaidBotSV](https://github.com/zyro670/NotForkBot.NET/wiki/RaidBot-SV) - Auto host raids for friends and family.
+
 -----
+
+**Legends Arcues: ArceusBot**
 Bot Types:
 - [Massive Mass Outbreak Hunter Bot](https://github.com/zyro670/NotForkBot.NET/wiki/1.-Massive-Mass-Outbreak-Bot): Automated entering/exiting town until a desired Species Outbreak is present. Permutation of paths also possible thanks to [PermuteMMO](https://github.com/kwsch/PermuteMMO).
 - [StaticAlphaScanBot](https://github.com/zyro670/NotForkBot.NET/wiki/2.-Static-Alpha-Scan): Scans all the Static Alpha Pokémon in the current map and return results specified.
@@ -7,8 +14,6 @@ Bot Types:
 - [DistortionBot](https://github.com/zyro670/NotForkBot.NET/wiki/4.-Distortion-Bot): Spams distortions.
 - [MultiSpawnerPathing](https://github.com/zyro670/NotForkBot.NET/wiki/5.-MultiSpawner-Pathing): Permutations for various MultiSpawner RNG.
 - `PlayerCoordScan`: Grabs and autofill player coordinates.
-
------
 
 - For each bot you can paste a discord channel to post an embed with the encounter you find under `ArceusEmbedChannels`. Type `$ae` or `$arceusembed` in a discord channel the bot acknowledges.
 
