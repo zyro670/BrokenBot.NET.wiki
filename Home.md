@@ -1,6 +1,7 @@
 **Scarlet/Violet EggBot and RaidBot**
 
 Bot Types:
+- [OverworldBotSV](https://github.com/zyro670/NotForkBot.NET/wiki/0.-OverworldBot-SV) - Scan up to 15 encounters around your character and afk for shinies.
 - [EggBotSV](https://github.com/zyro670/NotForkBot.NET/wiki/1.-EggBot-SV) - Bot egg encounters by making a sandwich in picnic and afking for shinies.
 - [RaidBotSV](https://github.com/zyro670/NotForkBot.NET/wiki/2.-RaidBot-SV) - Auto host raids for friends and family.
 
